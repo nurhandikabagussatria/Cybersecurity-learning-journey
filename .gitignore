@@ -29,3 +29,11 @@ Thumbs.db
 # Local lab data
 private-data/
 personal-data/
+
+# Obsidian local configuration
+.obsidian/
+.trash/
+
+# Private learning materials
+private/
+personal/
